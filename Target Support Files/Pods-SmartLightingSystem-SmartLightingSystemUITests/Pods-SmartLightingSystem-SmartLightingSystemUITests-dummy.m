@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+@interface PodsDummy_Pods_SmartLightingSystem_SmartLightingSystemUITests : NSObject
+@end
+@implementation PodsDummy_Pods_SmartLightingSystem_SmartLightingSystemUITests
+@end

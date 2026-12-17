@@ -1,0 +1,16 @@
+PODS:
+  - SSCustomTabbar (2.0.7)
+
+DEPENDENCIES:
+  - SSCustomTabbar
+
+SPEC REPOS:
+  trunk:
+    - SSCustomTabbar
+
+SPEC CHECKSUMS:
+  SSCustomTabbar: da05060b9916312a3b9af6b7640d6a298a335dfe
+
+PODFILE CHECKSUM: 8c07ce9eb3b4fb1201a25975c2408eb8c9aadd19
+
+COCOAPODS: 1.16.2

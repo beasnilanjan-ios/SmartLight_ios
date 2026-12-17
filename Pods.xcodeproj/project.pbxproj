@@ -1,0 +1,1008 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0300FBD8E4E98EE10A59F2D77EB4804F /* SSCustomTabbar-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BA59292C245A5AD24A2A50140CB985BA /* SSCustomTabbar-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		21F2C546DA99BE8B325B48FA51539050 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D66573C3081AC887F08053E18DB16501 /* UIKit.framework */; };
+		3CD3AFDB0C983EBF594C6E09205BB5E5 /* Declration&Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4AF84EAB20BB26119D1A2D54DBB272B /* Declration&Constants.swift */; };
+		4413D1C050D6F725596970BB7A547C68 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DA8A1E6A0C4AE7E7EE7F905298D41E0 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E2DD428527122B70911DB3C82275818 /* SwiftUITabbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEFB240546BA9E36A78A232756AF097 /* SwiftUITabbar.swift */; };
+		60D927CDD0D9083095FDE806B4C46438 /* Pods-SmartLightingSystemTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 09C7DE700CEA9AC9BF82246122FCE791 /* Pods-SmartLightingSystemTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		62D4B9D5EEC3A0A034D99883B454A913 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2094B4ADB60CC2FF63D261FCF257DFE1 /* SwiftUI.framework */; };
+		66E56E97EA9586A518CA469B71FCD17C /* Pods-SmartLightingSystemTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 708834929EFA01283779F1F55F3616D5 /* Pods-SmartLightingSystemTests-dummy.m */; };
+		68F20F0D1AD4BDBF529F6FA499C2DB97 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AE2110C75913799B1814837D0E021AE /* Foundation.framework */; };
+		6E1A47437FB60D858F8BF78A9BB60725 /* SwiftUISupport.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 94DF042BBC81B5C2FBBBCA5FC0C14580 /* SwiftUISupport.storyboard */; };
+		7442B34661BEE5FA02AE59444985A90F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AE2110C75913799B1814837D0E021AE /* Foundation.framework */; };
+		77900E8A00352C5381DE42388810FA5B /* Pods-SmartLightingSystem-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E226167A759433B866F774BB6DDB2747 /* Pods-SmartLightingSystem-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7A546C4E63DC7FF7D6A7B17198ED1272 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AE2110C75913799B1814837D0E021AE /* Foundation.framework */; };
+		8463239C113A62437EE3D2908835D275 /* Pods-SmartLightingSystem-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E60861613E9D21A7AF7A10D83FE2CA18 /* Pods-SmartLightingSystem-dummy.m */; };
+		B1CF8DF80803305659BB47AD323E7203 /* SSCustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C6D5C407761305B340BFD6814835FB8 /* SSCustomTabBar.swift */; };
+		BE3D5A7E3F7D683B0EFED81BC5379086 /* UIView+Extenstion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436DEC6907AC2D017833EA0609A26A77 /* UIView+Extenstion.swift */; };
+		CA58C16C74FBD4DF1E8258DA116DFAE6 /* SSCustomTabbar-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F6642682EDB048A25C4A2AB0F3B15DB1 /* SSCustomTabbar-dummy.m */; };
+		DE5F946489170655542D58F5D92B651C /* Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BCA684A12EE3F9E41F3328E4B035CD82 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m */; };
+		DF0D63C5425489312976F2E9510C415B /* SSCustomTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B88B64681EE6ADF49357A04DDAB80E2 /* SSCustomTabBarViewController.swift */; };
+		FBB9452F010A77D19E6E9A68E7747851 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AE2110C75913799B1814837D0E021AE /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57597D93366C36F5B2C94D01DA81E9CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FC14E4C0317FF7E3E52883B2B83DA13;
+			remoteInfo = SSCustomTabbar;
+		};
+		791118BA08E29CFBD4501743E6FB0426 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF4F2D050FFEAD2F16766F07329C80D9;
+			remoteInfo = "Pods-SmartLightingSystem";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09C7DE700CEA9AC9BF82246122FCE791 /* Pods-SmartLightingSystemTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SmartLightingSystemTests-umbrella.h"; sourceTree = "<group>"; };
+		0DA8A1E6A0C4AE7E7EE7F905298D41E0 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h"; sourceTree = "<group>"; };
+		103B3A81EEE5CC4623E3C7FF1E2454CB /* Pods-SmartLightingSystemTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystemTests.debug.xcconfig"; sourceTree = "<group>"; };
+		1ED3CA6BF118B917A2702D8AF69C28C3 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests-Info.plist"; sourceTree = "<group>"; };
+		2094B4ADB60CC2FF63D261FCF257DFE1 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/SwiftUI.framework; sourceTree = DEVELOPER_DIR; };
+		25F0089CA84A1B42998F9C38B94E659D /* SSCustomTabbar.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SSCustomTabbar.modulemap; sourceTree = "<group>"; };
+		2AE2110C75913799B1814837D0E021AE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		2E829A68B7428CE1ECEA81A3066E3D77 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests.release.xcconfig"; sourceTree = "<group>"; };
+		340F190EBAF410F0B6B9EC84D96BFAA2 /* Pods-SmartLightingSystem */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SmartLightingSystem"; path = Pods_SmartLightingSystem.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		375092AE2C7F78E3A83CA59AE394471A /* Pods-SmartLightingSystemTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SmartLightingSystemTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		436DEC6907AC2D017833EA0609A26A77 /* UIView+Extenstion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UIView+Extenstion.swift"; path = "SSCustomTabBar/Classes/UIView+Extenstion.swift"; sourceTree = "<group>"; };
+		4509E825D701174639B882F089D01924 /* Pods-SmartLightingSystem-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SmartLightingSystem-acknowledgements.markdown"; sourceTree = "<group>"; };
+		4CD136E66F5685C7B4DC3CD2875D94A0 /* Pods-SmartLightingSystemTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystemTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		5225A1742F7E40406ADA9F2B0CB9DDAA /* Pods-SmartLightingSystemTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SmartLightingSystemTests-frameworks.sh"; sourceTree = "<group>"; };
+		53351B0D8DF6FCEC7C59238DE8525D47 /* SSCustomTabbar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SSCustomTabbar.release.xcconfig; sourceTree = "<group>"; };
+		5B88B64681EE6ADF49357A04DDAB80E2 /* SSCustomTabBarViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SSCustomTabBarViewController.swift; path = SSCustomTabBar/Classes/SSCustomTabBarViewController.swift; sourceTree = "<group>"; };
+		5B92F98A0D4DF1FCCCE0B14C0062DC99 /* SSCustomTabbar.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SSCustomTabbar.debug.xcconfig; sourceTree = "<group>"; };
+		5F43E24E8E579004ADA8E86BCE7318AC /* Pods-SmartLightingSystemTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SmartLightingSystemTests.modulemap"; sourceTree = "<group>"; };
+		625754F8FEEE80DBC820003BDABAE428 /* SSCustomTabbar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SSCustomTabbar-Info.plist"; sourceTree = "<group>"; };
+		708834929EFA01283779F1F55F3616D5 /* Pods-SmartLightingSystemTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SmartLightingSystemTests-dummy.m"; sourceTree = "<group>"; };
+		7811A12269DF43E6BAEEB98BB9BBD084 /* Pods-SmartLightingSystem-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystem-Info.plist"; sourceTree = "<group>"; };
+		7C75DE32312A8B05586BDE08B4284E30 /* Pods-SmartLightingSystem-SmartLightingSystemUITests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SmartLightingSystem-SmartLightingSystemUITests"; path = Pods_SmartLightingSystem_SmartLightingSystemUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CD66BDA9C15054FF61E8757C4BCA883 /* Pods-SmartLightingSystem.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystem.release.xcconfig"; sourceTree = "<group>"; };
+		8B56FCD375814E84D092E2847B579BF4 /* SSCustomTabbar-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SSCustomTabbar-prefix.pch"; sourceTree = "<group>"; };
+		8C6D5C407761305B340BFD6814835FB8 /* SSCustomTabBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SSCustomTabBar.swift; path = SSCustomTabBar/Classes/SSCustomTabBar.swift; sourceTree = "<group>"; };
+		907E93F23DE4FBFF6CA9294B6F8A9B2F /* Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		94DF042BBC81B5C2FBBBCA5FC0C14580 /* SwiftUISupport.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = SwiftUISupport.storyboard; path = SSCustomTabBar/SwiftUI/SwiftUISupport.storyboard; sourceTree = "<group>"; };
+		9CEFB240546BA9E36A78A232756AF097 /* SwiftUITabbar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwiftUITabbar.swift; path = SSCustomTabBar/Classes/SwiftUITabbar.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AC4FA7C0C6964EF249633194CD13F0E9 /* Pods-SmartLightingSystem.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystem.debug.xcconfig"; sourceTree = "<group>"; };
+		B068CF8A23CBA20D620F5C9810FE0CAB /* Pods-SmartLightingSystem.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SmartLightingSystem.modulemap"; sourceTree = "<group>"; };
+		B0962F42028FDE7AF5F31396C6681E58 /* Pods-SmartLightingSystemTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystemTests-Info.plist"; sourceTree = "<group>"; };
+		BA59292C245A5AD24A2A50140CB985BA /* SSCustomTabbar-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SSCustomTabbar-umbrella.h"; sourceTree = "<group>"; };
+		BBD7CAD085F9D556C13A22FF89035508 /* Pods-SmartLightingSystemTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystemTests.release.xcconfig"; sourceTree = "<group>"; };
+		BCA684A12EE3F9E41F3328E4B035CD82 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m"; sourceTree = "<group>"; };
+		C4AF84EAB20BB26119D1A2D54DBB272B /* Declration&Constants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Declration&Constants.swift"; path = "SSCustomTabBar/Classes/Declration&Constants.swift"; sourceTree = "<group>"; };
+		CCD3D61FFB9FA21D87EE945CDCB89030 /* SSCustomTabbar */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SSCustomTabbar; path = SSCustomTabbar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D66573C3081AC887F08053E18DB16501 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		E226167A759433B866F774BB6DDB2747 /* Pods-SmartLightingSystem-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SmartLightingSystem-umbrella.h"; sourceTree = "<group>"; };
+		E60861613E9D21A7AF7A10D83FE2CA18 /* Pods-SmartLightingSystem-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SmartLightingSystem-dummy.m"; sourceTree = "<group>"; };
+		F23DDDC7BB08F25DC61DB895ED0C9573 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		F300D62B03AEB211E9BD83C601DC45AC /* Pods-SmartLightingSystemTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SmartLightingSystemTests"; path = Pods_SmartLightingSystemTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6642682EDB048A25C4A2AB0F3B15DB1 /* SSCustomTabbar-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SSCustomTabbar-dummy.m"; sourceTree = "<group>"; };
+		F8492B9371CEFDD6AC31CCC341BE8209 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests.modulemap"; sourceTree = "<group>"; };
+		F9F323D3B362E0F7223CAFBF89B0A825 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		FF8789C19F7FCF83104D49B35CA4A708 /* Pods-SmartLightingSystem-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartLightingSystem-acknowledgements.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		33E184186E4752B97F0676DDE206C094 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68F20F0D1AD4BDBF529F6FA499C2DB97 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CDA862F1A406F58E2E9F057A4D203FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A546C4E63DC7FF7D6A7B17198ED1272 /* Foundation.framework in Frameworks */,
+				62D4B9D5EEC3A0A034D99883B454A913 /* SwiftUI.framework in Frameworks */,
+				21F2C546DA99BE8B325B48FA51539050 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2AC6F5A0AE6A1697DB9EDB57CC907CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7442B34661BEE5FA02AE59444985A90F /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E519834D5B667AFC2AB686A26BB9DCE8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBB9452F010A77D19E6E9A68E7747851 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3CFDA1CF727D7CF4C111FA3731550912 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2AF66EA5D8F992DC50A4FBE69B3B0309 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AFDC9DDD1A3DC5B7C2A1ACACB1BAE026 /* SSCustomTabbar */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		3CFDA1CF727D7CF4C111FA3731550912 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				2AE2110C75913799B1814837D0E021AE /* Foundation.framework */,
+				2094B4ADB60CC2FF63D261FCF257DFE1 /* SwiftUI.framework */,
+				D66573C3081AC887F08053E18DB16501 /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		524D9A17A8029C95939773CA066D0EBA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				94DF042BBC81B5C2FBBBCA5FC0C14580 /* SwiftUISupport.storyboard */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		5B584FA18815136E057C8771F91DA7BB /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				25F0089CA84A1B42998F9C38B94E659D /* SSCustomTabbar.modulemap */,
+				F6642682EDB048A25C4A2AB0F3B15DB1 /* SSCustomTabbar-dummy.m */,
+				625754F8FEEE80DBC820003BDABAE428 /* SSCustomTabbar-Info.plist */,
+				8B56FCD375814E84D092E2847B579BF4 /* SSCustomTabbar-prefix.pch */,
+				BA59292C245A5AD24A2A50140CB985BA /* SSCustomTabbar-umbrella.h */,
+				5B92F98A0D4DF1FCCCE0B14C0062DC99 /* SSCustomTabbar.debug.xcconfig */,
+				53351B0D8DF6FCEC7C59238DE8525D47 /* SSCustomTabbar.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SSCustomTabbar";
+			sourceTree = "<group>";
+		};
+		66DA077991D557DAFEC648C76484DE8C /* Pods-SmartLightingSystem-SmartLightingSystemUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F8492B9371CEFDD6AC31CCC341BE8209 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.modulemap */,
+				907E93F23DE4FBFF6CA9294B6F8A9B2F /* Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.markdown */,
+				F9F323D3B362E0F7223CAFBF89B0A825 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-acknowledgements.plist */,
+				BCA684A12EE3F9E41F3328E4B035CD82 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m */,
+				1ED3CA6BF118B917A2702D8AF69C28C3 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-Info.plist */,
+				0DA8A1E6A0C4AE7E7EE7F905298D41E0 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h */,
+				F23DDDC7BB08F25DC61DB895ED0C9573 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.debug.xcconfig */,
+				2E829A68B7428CE1ECEA81A3066E3D77 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.release.xcconfig */,
+			);
+			name = "Pods-SmartLightingSystem-SmartLightingSystemUITests";
+			path = "Target Support Files/Pods-SmartLightingSystem-SmartLightingSystemUITests";
+			sourceTree = "<group>";
+		};
+		6B4B0F2EB5C953B46BCBF65D4549529B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				340F190EBAF410F0B6B9EC84D96BFAA2 /* Pods-SmartLightingSystem */,
+				7C75DE32312A8B05586BDE08B4284E30 /* Pods-SmartLightingSystem-SmartLightingSystemUITests */,
+				F300D62B03AEB211E9BD83C601DC45AC /* Pods-SmartLightingSystemTests */,
+				CCD3D61FFB9FA21D87EE945CDCB89030 /* SSCustomTabbar */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8ECA9BCF47B4844D339A2C21148587D5 /* Pods-SmartLightingSystemTests */ = {
+			isa = PBXGroup;
+			children = (
+				5F43E24E8E579004ADA8E86BCE7318AC /* Pods-SmartLightingSystemTests.modulemap */,
+				375092AE2C7F78E3A83CA59AE394471A /* Pods-SmartLightingSystemTests-acknowledgements.markdown */,
+				4CD136E66F5685C7B4DC3CD2875D94A0 /* Pods-SmartLightingSystemTests-acknowledgements.plist */,
+				708834929EFA01283779F1F55F3616D5 /* Pods-SmartLightingSystemTests-dummy.m */,
+				5225A1742F7E40406ADA9F2B0CB9DDAA /* Pods-SmartLightingSystemTests-frameworks.sh */,
+				B0962F42028FDE7AF5F31396C6681E58 /* Pods-SmartLightingSystemTests-Info.plist */,
+				09C7DE700CEA9AC9BF82246122FCE791 /* Pods-SmartLightingSystemTests-umbrella.h */,
+				103B3A81EEE5CC4623E3C7FF1E2454CB /* Pods-SmartLightingSystemTests.debug.xcconfig */,
+				BBD7CAD085F9D556C13A22FF89035508 /* Pods-SmartLightingSystemTests.release.xcconfig */,
+			);
+			name = "Pods-SmartLightingSystemTests";
+			path = "Target Support Files/Pods-SmartLightingSystemTests";
+			sourceTree = "<group>";
+		};
+		9579A1762CBF1F2A994B41DE3D5CB484 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EBB65AFB9F0D4A15FD6807F2F218A772 /* Pods-SmartLightingSystem */,
+				66DA077991D557DAFEC648C76484DE8C /* Pods-SmartLightingSystem-SmartLightingSystemUITests */,
+				8ECA9BCF47B4844D339A2C21148587D5 /* Pods-SmartLightingSystemTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		AFDC9DDD1A3DC5B7C2A1ACACB1BAE026 /* SSCustomTabbar */ = {
+			isa = PBXGroup;
+			children = (
+				C4AF84EAB20BB26119D1A2D54DBB272B /* Declration&Constants.swift */,
+				8C6D5C407761305B340BFD6814835FB8 /* SSCustomTabBar.swift */,
+				5B88B64681EE6ADF49357A04DDAB80E2 /* SSCustomTabBarViewController.swift */,
+				9CEFB240546BA9E36A78A232756AF097 /* SwiftUITabbar.swift */,
+				436DEC6907AC2D017833EA0609A26A77 /* UIView+Extenstion.swift */,
+				524D9A17A8029C95939773CA066D0EBA /* Resources */,
+				5B584FA18815136E057C8771F91DA7BB /* Support Files */,
+			);
+			name = SSCustomTabbar;
+			path = SSCustomTabbar;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
+				2AF66EA5D8F992DC50A4FBE69B3B0309 /* Pods */,
+				6B4B0F2EB5C953B46BCBF65D4549529B /* Products */,
+				9579A1762CBF1F2A994B41DE3D5CB484 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		EBB65AFB9F0D4A15FD6807F2F218A772 /* Pods-SmartLightingSystem */ = {
+			isa = PBXGroup;
+			children = (
+				B068CF8A23CBA20D620F5C9810FE0CAB /* Pods-SmartLightingSystem.modulemap */,
+				4509E825D701174639B882F089D01924 /* Pods-SmartLightingSystem-acknowledgements.markdown */,
+				FF8789C19F7FCF83104D49B35CA4A708 /* Pods-SmartLightingSystem-acknowledgements.plist */,
+				E60861613E9D21A7AF7A10D83FE2CA18 /* Pods-SmartLightingSystem-dummy.m */,
+				7811A12269DF43E6BAEEB98BB9BBD084 /* Pods-SmartLightingSystem-Info.plist */,
+				E226167A759433B866F774BB6DDB2747 /* Pods-SmartLightingSystem-umbrella.h */,
+				AC4FA7C0C6964EF249633194CD13F0E9 /* Pods-SmartLightingSystem.debug.xcconfig */,
+				7CD66BDA9C15054FF61E8757C4BCA883 /* Pods-SmartLightingSystem.release.xcconfig */,
+			);
+			name = "Pods-SmartLightingSystem";
+			path = "Target Support Files/Pods-SmartLightingSystem";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0AEF6B3C0159EF45A9960517FB45A6D2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0300FBD8E4E98EE10A59F2D77EB4804F /* SSCustomTabbar-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		913C934F8AFA789D4272ECBAE8867F08 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77900E8A00352C5381DE42388810FA5B /* Pods-SmartLightingSystem-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A1CA49940018774535C994A4C846931 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4413D1C050D6F725596970BB7A547C68 /* Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CE5FB77C224FA6CCD7AE65F5AC779D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60D927CDD0D9083095FDE806B4C46438 /* Pods-SmartLightingSystemTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1FC14E4C0317FF7E3E52883B2B83DA13 /* SSCustomTabbar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 141F21A862B1D372CFDE531505BFA9AF /* Build configuration list for PBXNativeTarget "SSCustomTabbar" */;
+			buildPhases = (
+				0AEF6B3C0159EF45A9960517FB45A6D2 /* Headers */,
+				B371589BDCCF7E74CDEB1EB0AF688886 /* Sources */,
+				6CDA862F1A406F58E2E9F057A4D203FF /* Frameworks */,
+				46A210550CF78211A2D9FCB31B8EDEB9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SSCustomTabbar;
+			productName = SSCustomTabbar;
+			productReference = CCD3D61FFB9FA21D87EE945CDCB89030 /* SSCustomTabbar */;
+			productType = "com.apple.product-type.framework";
+		};
+		319CC816712479C673819C6FABCA4505 /* Pods-SmartLightingSystemTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AC4CD9952E46C81E0135C85FF8394E1 /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystemTests" */;
+			buildPhases = (
+				B3CE5FB77C224FA6CCD7AE65F5AC779D /* Headers */,
+				B613C3B0C919C74E62B63776298466A3 /* Sources */,
+				E519834D5B667AFC2AB686A26BB9DCE8 /* Frameworks */,
+				9C22FF8E331E435ABAF9A2293A07004A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B218F55262C4E5FE5706BB81813295D4 /* PBXTargetDependency */,
+				7FE0B2335B5B0593CFA2AE8DD937D253 /* PBXTargetDependency */,
+			);
+			name = "Pods-SmartLightingSystemTests";
+			productName = Pods_SmartLightingSystemTests;
+			productReference = F300D62B03AEB211E9BD83C601DC45AC /* Pods-SmartLightingSystemTests */;
+			productType = "com.apple.product-type.framework";
+		};
+		39E0BC3102183A2F92B21A8C5217DFD4 /* Pods-SmartLightingSystem-SmartLightingSystemUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C94D8420E917C667693A91B5892782E /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystem-SmartLightingSystemUITests" */;
+			buildPhases = (
+				9A1CA49940018774535C994A4C846931 /* Headers */,
+				D3021198BB8678DFFF00D3C7CBAE0F91 /* Sources */,
+				A2AC6F5A0AE6A1697DB9EDB57CC907CA /* Frameworks */,
+				714D13EA40D249BE283A751490C45A7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-SmartLightingSystem-SmartLightingSystemUITests";
+			productName = Pods_SmartLightingSystem_SmartLightingSystemUITests;
+			productReference = 7C75DE32312A8B05586BDE08B4284E30 /* Pods-SmartLightingSystem-SmartLightingSystemUITests */;
+			productType = "com.apple.product-type.framework";
+		};
+		BF4F2D050FFEAD2F16766F07329C80D9 /* Pods-SmartLightingSystem */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18E45B8EC9607D5B5BA221CA81873741 /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystem" */;
+			buildPhases = (
+				913C934F8AFA789D4272ECBAE8867F08 /* Headers */,
+				2EFF9CD594C042808DEB5566A8B76C1A /* Sources */,
+				33E184186E4752B97F0676DDE206C094 /* Frameworks */,
+				50D6A2BE800B3BD4BDDBBE7C22F0552F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-SmartLightingSystem";
+			productName = Pods_SmartLightingSystem;
+			productReference = 340F190EBAF410F0B6B9EC84D96BFAA2 /* Pods-SmartLightingSystem */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6B4B0F2EB5C953B46BCBF65D4549529B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF4F2D050FFEAD2F16766F07329C80D9 /* Pods-SmartLightingSystem */,
+				39E0BC3102183A2F92B21A8C5217DFD4 /* Pods-SmartLightingSystem-SmartLightingSystemUITests */,
+				319CC816712479C673819C6FABCA4505 /* Pods-SmartLightingSystemTests */,
+				1FC14E4C0317FF7E3E52883B2B83DA13 /* SSCustomTabbar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		46A210550CF78211A2D9FCB31B8EDEB9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E1A47437FB60D858F8BF78A9BB60725 /* SwiftUISupport.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50D6A2BE800B3BD4BDDBBE7C22F0552F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		714D13EA40D249BE283A751490C45A7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C22FF8E331E435ABAF9A2293A07004A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2EFF9CD594C042808DEB5566A8B76C1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8463239C113A62437EE3D2908835D275 /* Pods-SmartLightingSystem-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B371589BDCCF7E74CDEB1EB0AF688886 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CD3AFDB0C983EBF594C6E09205BB5E5 /* Declration&Constants.swift in Sources */,
+				B1CF8DF80803305659BB47AD323E7203 /* SSCustomTabBar.swift in Sources */,
+				CA58C16C74FBD4DF1E8258DA116DFAE6 /* SSCustomTabbar-dummy.m in Sources */,
+				DF0D63C5425489312976F2E9510C415B /* SSCustomTabBarViewController.swift in Sources */,
+				4E2DD428527122B70911DB3C82275818 /* SwiftUITabbar.swift in Sources */,
+				BE3D5A7E3F7D683B0EFED81BC5379086 /* UIView+Extenstion.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B613C3B0C919C74E62B63776298466A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66E56E97EA9586A518CA469B71FCD17C /* Pods-SmartLightingSystemTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3021198BB8678DFFF00D3C7CBAE0F91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE5F946489170655542D58F5D92B651C /* Pods-SmartLightingSystem-SmartLightingSystemUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7FE0B2335B5B0593CFA2AE8DD937D253 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SSCustomTabbar;
+			target = 1FC14E4C0317FF7E3E52883B2B83DA13 /* SSCustomTabbar */;
+			targetProxy = 57597D93366C36F5B2C94D01DA81E9CE /* PBXContainerItemProxy */;
+		};
+		B218F55262C4E5FE5706BB81813295D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SmartLightingSystem";
+			target = BF4F2D050FFEAD2F16766F07329C80D9 /* Pods-SmartLightingSystem */;
+			targetProxy = 791118BA08E29CFBD4501743E6FB0426 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		150817FA30FEBE4F5625D79671420CBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AC4FA7C0C6964EF249633194CD13F0E9 /* Pods-SmartLightingSystem.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystem/Pods-SmartLightingSystem-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystem/Pods-SmartLightingSystem.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3C5D64AE485A53F1CAA73A44C6017445 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 53351B0D8DF6FCEC7C59238DE8525D47 /* SSCustomTabbar.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SSCustomTabbar/SSCustomTabbar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SSCustomTabbar/SSCustomTabbar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SSCustomTabbar/SSCustomTabbar.modulemap";
+				PRODUCT_MODULE_NAME = SSCustomTabbar;
+				PRODUCT_NAME = SSCustomTabbar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		4C2B5509A721FCE99D4ADA92A2D443AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F23DDDC7BB08F25DC61DB895ED0C9573 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystem-SmartLightingSystemUITests/Pods-SmartLightingSystem-SmartLightingSystemUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystem-SmartLightingSystemUITests/Pods-SmartLightingSystem-SmartLightingSystemUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		4D3A855762C3F7D8B601A1FB952216A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7CD66BDA9C15054FF61E8757C4BCA883 /* Pods-SmartLightingSystem.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystem/Pods-SmartLightingSystem-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystem/Pods-SmartLightingSystem.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6A5C026ED62BBFE3380CD257EEFAEB20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		73B17FB76AA91D45DAE61F3BB26351BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2E829A68B7428CE1ECEA81A3066E3D77 /* Pods-SmartLightingSystem-SmartLightingSystemUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystem-SmartLightingSystemUITests/Pods-SmartLightingSystem-SmartLightingSystemUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystem-SmartLightingSystemUITests/Pods-SmartLightingSystem-SmartLightingSystemUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9B6411EFBFA2A0D43D651D7FAB1613A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BBD7CAD085F9D556C13A22FF89035508 /* Pods-SmartLightingSystemTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystemTests/Pods-SmartLightingSystemTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystemTests/Pods-SmartLightingSystemTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B0988F4F83397BE7FE923362E953169F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B92F98A0D4DF1FCCCE0B14C0062DC99 /* SSCustomTabbar.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SSCustomTabbar/SSCustomTabbar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SSCustomTabbar/SSCustomTabbar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SSCustomTabbar/SSCustomTabbar.modulemap";
+				PRODUCT_MODULE_NAME = SSCustomTabbar;
+				PRODUCT_NAME = SSCustomTabbar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E873CA97BD124B21839AF13C9BE1CD18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		FD9791143571FEA94ED2BAB6E9FED9DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 103B3A81EEE5CC4623E3C7FF1E2454CB /* Pods-SmartLightingSystemTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SmartLightingSystemTests/Pods-SmartLightingSystemTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartLightingSystemTests/Pods-SmartLightingSystemTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		141F21A862B1D372CFDE531505BFA9AF /* Build configuration list for PBXNativeTarget "SSCustomTabbar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0988F4F83397BE7FE923362E953169F /* Debug */,
+				3C5D64AE485A53F1CAA73A44C6017445 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		18E45B8EC9607D5B5BA221CA81873741 /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystem" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				150817FA30FEBE4F5625D79671420CBE /* Debug */,
+				4D3A855762C3F7D8B601A1FB952216A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C94D8420E917C667693A91B5892782E /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystem-SmartLightingSystemUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C2B5509A721FCE99D4ADA92A2D443AC /* Debug */,
+				73B17FB76AA91D45DAE61F3BB26351BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A5C026ED62BBFE3380CD257EEFAEB20 /* Debug */,
+				E873CA97BD124B21839AF13C9BE1CD18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AC4CD9952E46C81E0135C85FF8394E1 /* Build configuration list for PBXNativeTarget "Pods-SmartLightingSystemTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD9791143571FEA94ED2BAB6E9FED9DD /* Debug */,
+				9B6411EFBFA2A0D43D651D7FAB1613A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

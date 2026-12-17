@@ -1,0 +1,6 @@
+framework module Pods_SmartLightingSystem_SmartLightingSystemUITests {
+  umbrella header "Pods-SmartLightingSystem-SmartLightingSystemUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
